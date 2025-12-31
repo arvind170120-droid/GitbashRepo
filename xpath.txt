@@ -1,0 +1,28 @@
+/html/body/div[@class='master-wrapper-page']/div[@class='master-wrapper-content']/div[@class='master-wrapper-main']/div[@class='leftside-3']/div[@class='block block-category-navigation']/div[@class='listbox']/ul[@class='list']/li[2]/a
+
+//a[contains(text(),'Apparel &')]/../../li[6]/a[contains(text(),'Jewelry')]
+
+//ul[@class='top-menu']/li/a[contains(text(),'Books')]
+
+//span[text()='Sign up for our newsletter:']
+
+//div[@class="si-table-row"]
+
+//p[text()='Puneri Paltan']/ancestor::div[@class="row-head"]//li[@class="form-item lost"]|//p[text()='Puneri Paltan']/ancestor::div[@class="row-head"]//li[@class="form-item win"]
+
+//p[text()='Puneri Paltan']/ancestor::div[@class="row-head"]//li
+
+
+//span[@class="discountOffer" and substring-before(text(),'%')>5]=woohoo
+//span[@class="si-fname si-text"][not(starts-with(text(),'South'))]=iccmens t20
+//a[@class="_9Wy27C"]/*[name()='svg']-filp
+
+AirIndia
+
+//div[text()='Business']/following-sibling::div/descendant::refx-price-cont[@class="price-cont-flight-price ng-star-inserted"]
+
+//div[@class="upsell-premium-row-pres-container"]/descendant::div[@class="refx-caption operating-airline-container ng-star-inserted"]|//div[text()='Business']/following-sibling::div/descendant::refx-price-cont[@class="price-cont-flight-price ng-star-inserted"]
+
+//div[@data-cy="table-content"]/div[@class="sc-26c0a561-4 kaSJtG"]|//div[@data-cy="table-content"]/div[@data-cy="medal-module" and @title="Gold" ]
+
+
